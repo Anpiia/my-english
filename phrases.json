@@ -1,4 +1,117 @@
 {
   "version": 1,
-  "phrases": []
+  "phrases": [
+    {
+      "id": "learn-20261211-001",
+      "de": "Ich war noch nie hier.",
+      "en": "I've never been here before.",
+      "cat": "Travelling",
+      "note": "Present perfect: have/has + past participle. before betont „bisher“."
+    },
+    {
+      "id": "learn-20261211-002",
+      "de": "Ich freue mich darauf, das Land zu erkunden.",
+      "en": "I'm looking forward to exploring the country.",
+      "cat": "Travelling",
+      "note": "look forward to + Verb mit -ing."
+    },
+    {
+      "id": "learn-20261211-003",
+      "de": "Ich bleibe 14 Tage hier.",
+      "en": "I'm staying here for 14 days.",
+      "cat": "Travelling",
+      "note": "Für einen geplanten Aufenthalt nutzt man oft das Present Continuous. for + Zeitraum."
+    },
+    {
+      "id": "learn-20261211-004",
+      "de": "Ich bin es nicht gewohnt, alleine zu reisen.",
+      "en": "I'm not used to travelling on my own.",
+      "cat": "Travelling",
+      "note": "be used to + noun/-ing; on my own = allein."
+    },
+    {
+      "id": "learn-20261211-005",
+      "de": "Auswärts essen",
+      "en": "Eat out",
+      "cat": "Everyday life",
+      "note": "eat out = in einem Restaurant oder außer Haus essen."
+    },
+    {
+      "id": "learn-20261211-006",
+      "de": "Ich bin es gewohnt, mit dem Auto zu reisen.",
+      "en": "I'm used to travelling by car.",
+      "cat": "Travelling",
+      "note": "be used to + noun/-ing; by car ohne Artikel."
+    },
+    {
+      "id": "learn-20261211-007",
+      "de": "Ich bin es gewohnt, mit dem Zug zu reisen.",
+      "en": "I'm used to travelling by train.",
+      "cat": "Travelling",
+      "note": "by train ohne Artikel."
+    },
+    {
+      "id": "learn-20261211-008",
+      "de": "Eine einzelne unfreundliche Person",
+      "en": "A single unfriendly person",
+      "cat": "Everyday life",
+      "note": "single betont hier „eine einzige“."
+    },
+    {
+      "id": "learn-20261211-009",
+      "de": "Trotz seiner Größe",
+      "en": "Despite its size",
+      "cat": "Everyday life",
+      "note": "despite + noun phrase; nicht despite of."
+    },
+    {
+      "id": "learn-20261211-010",
+      "de": "Sich in Japan fortzubewegen ist sehr praktisch.",
+      "en": "Getting around Japan is very convenient.",
+      "cat": "Travelling",
+      "note": "Getting around wird hier als Gerundium zum Satzsubjekt."
+    },
+    {
+      "id": "learn-20261211-011",
+      "de": "Rückblickend hätten wir länger bleiben sollen.",
+      "en": "Looking back, we should have stayed longer.",
+      "cat": "Travelling",
+      "note": "should have + past participle für etwas, das rückblickend besser gewesen wäre."
+    },
+    {
+      "id": "learn-20261211-012",
+      "de": "Es ist ziemlich üblich, ...",
+      "en": "It's quite common to ...",
+      "cat": "Everyday life",
+      "note": "common to + infinitive."
+    },
+    {
+      "id": "learn-20261211-013",
+      "de": "Was uns am meisten überrascht hat, war ...",
+      "en": "What surprised us most was ...",
+      "cat": "Travelling",
+      "note": "What-clause als Satzsubjekt; most steht vor dem Vollverb."
+    },
+    {
+      "id": "learn-20261211-014",
+      "de": "Im Vergleich zu Deutschland ...",
+      "en": "Compared to Germany, ...",
+      "cat": "Everyday life",
+      "note": "compared to = im Vergleich zu."
+    },
+    {
+      "id": "learn-20261211-015",
+      "de": "Gut organisiert",
+      "en": "Well-organised",
+      "cat": "Everyday life",
+      "note": "Adjektiv mit Bindestrich; britische Schreibweise mit -s-."
+    },
+    {
+      "id": "learn-20261211-016",
+      "de": "Ich bin es eher gewohnt, in Deutschland herumzufahren.",
+      "en": "I'm more used to driving around in Germany.",
+      "cat": "Travelling",
+      "note": "be more used to + -ing; drive around = herumfahren."
+    }
+  ]
 }
