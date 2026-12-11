@@ -112,6 +112,55 @@
       "en": "I'm more used to driving around in Germany.",
       "cat": "Travelling",
       "note": "be more used to + -ing; drive around = herumfahren."
+    },
+    {
+      "id": "learn-20261211-017",
+      "de": "Ich bin letztes Jahr nach München gezogen und lebe seitdem dort.",
+      "en": "I moved to Munich last year and I've been living there ever since.",
+      "cat": "Everyday life",
+      "note": "Für etwas, das in der Vergangenheit begann und bis heute andauert: have/has been + -ing; ever since = seitdem."
+    },
+    {
+      "id": "learn-20261211-018",
+      "de": "Ich arbeite seit drei Jahren in der IT und davor habe ich im Vertrieb gearbeitet.",
+      "en": "I've been working in IT for three years, and before that I worked in sales.",
+      "cat": "Work",
+      "note": "Present perfect continuous für die bis heute andauernde Tätigkeit; simple past für den abgeschlossenen früheren Job."
+    },
+    {
+      "id": "learn-20261211-019",
+      "de": "Ich muss gehen. (äußere Verpflichtung / Regel)",
+      "en": "I have to go.",
+      "cat": "Everyday life",
+      "note": "have to beschreibt häufig eine Verpflichtung oder Vorgabe von außen."
+    },
+    {
+      "id": "learn-20261211-020",
+      "de": "Ich muss gehen. (persönliche Notwendigkeit)",
+      "en": "I need to go.",
+      "cat": "Everyday life",
+      "note": "need to betont eher eine persönliche Notwendigkeit."
+    },
+    {
+      "id": "learn-20261211-021",
+      "de": "Ich werde morgen meine Freundin besuchen. (fester Plan)",
+      "en": "I'm going to visit my friend tomorrow.",
+      "cat": "Everyday life",
+      "note": "going to verwendet man oft für bereits bestehende Absichten oder Pläne."
+    },
+    {
+      "id": "learn-20261211-022",
+      "de": "Ich helfe dir. (spontane Entscheidung)",
+      "en": "I'll help you.",
+      "cat": "Everyday life",
+      "note": "will passt häufig zu spontanen Entscheidungen oder Angeboten."
+    },
+    {
+      "id": "learn-20261211-023",
+      "de": "Ich glaube, es wird später regnen.",
+      "en": "I think it will rain later.",
+      "cat": "Everyday life",
+      "note": "will wird oft für Vorhersagen und Einschätzungen verwendet."
     }
   ]
 }
