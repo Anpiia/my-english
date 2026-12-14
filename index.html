@@ -25,7 +25,7 @@ async function syncPhrases(){const status=document.getElementById('syncStatus');
 function save(){localStorage.setItem(KEY,JSON.stringify(cards));updateStats();renderCollection()}
 function updateStats(){totalCount.textContent=cards.length;knownCount.textContent=cards.filter(x=>x.excluded).length;dueCount.textContent=cards.filter(x=>!x.excluded).length}
 function tab(n){document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===n));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.tab===n));if(n==='collection')renderCollection();if(n==='home')updateStats()}
-document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>tab(b.dataset.tab));
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>b.dataset.tab==='review'?startReview():tab(b.dataset.tab));
 function startReview(){queue=cards.filter(x=>!x.excluded).map(x=>({id:x.id,de:x.de,en:x.en,cat:x.cat,note:x.note||''}));index=0;tab('review');showCard()}
 function showCard(){
  const answerAreaEl=document.getElementById('answerArea'),revealBtnEl=document.getElementById('revealBtn'),nextRowEl=document.getElementById('nextRow'),finishBtnEl=document.getElementById('finishBtn');
