@@ -1,1 +1,17 @@
-{"name":"My English – Personal Trainer","short_name":"My English","start_url":"./","display":"standalone","background_color":"#f7f7f5","theme_color":"#f7f7f5","description":"Deine persönliche Sammlung englischer Alltagsformulierungen."}
+{
+  "name": "My English Coach",
+  "short_name": "My English",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f5",
+  "theme_color": "#f7f7f5",
+  "description": "Dein persönlicher Coach für natürliches gesprochenes Englisch.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
