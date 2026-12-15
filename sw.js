@@ -1,5 +1,5 @@
 const CACHE='my-english-v11';
-const FILES=['./','./index.html','./manifest.json','./icon.svg','./icon.png','./icon.png'];
+const FILES=['./','./index.html','./manifest.json','./icon.svg','./icon.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  const names=await caches.keys();
