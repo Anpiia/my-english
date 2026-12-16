@@ -161,6 +161,1364 @@
       "en": "I think it will rain later.",
       "cat": "Everyday life",
       "note": "will wird oft für Vorhersagen und Einschätzungen verwendet."
+    },
+    {
+      "id": "learn-20261216-001",
+      "de": "Wie war deine Woche bisher?",
+      "en": "How has your week been so far?",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-002",
+      "de": "Meine Woche war bisher ziemlich langweilig.",
+      "en": "My week has been pretty boring so far.",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-003",
+      "de": "Ich war in letzter Zeit ziemlich beschäftigt.",
+      "en": "I’ve been quite busy lately.",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-004",
+      "de": "Ich habe bei der Arbeit nicht so viel zu tun.",
+      "en": "I don’t have that much to do at work.",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-005",
+      "de": "Ich habe momentan viel freie Zeit.",
+      "en": "I have a lot of time on my hands.",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-006",
+      "de": "Die Zeit scheint einfach nicht zu vergehen.",
+      "en": "Time just doesn’t seem to fly.",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-007",
+      "de": "Ich bin momentan nicht sehr beschäftigt.",
+      "en": "I’m not very busy at the moment.",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-008",
+      "de": "Ich habe viel Zeit, um über Dinge nachzudenken.",
+      "en": "I have a lot of time to think about things.",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-009",
+      "de": "Mir geht es in letzter Zeit nicht besonders gut.",
+      "en": "I haven’t been feeling very good lately.",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-010",
+      "de": "So war meine Woche bisher.",
+      "en": "That’s how my week has been so far.",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-011",
+      "de": "Im Moment …",
+      "en": "At the moment …",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-012",
+      "de": "In letzter Zeit …",
+      "en": "Lately …",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-013",
+      "de": "Bisher …",
+      "en": "So far …",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-014",
+      "de": "Vorläufig / fürs Erste …",
+      "en": "For the time being …",
+      "cat": "Everyday life",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-015",
+      "de": "Ich bin noch neu im Job.",
+      "en": "I’m still new to the job.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-016",
+      "de": "Ich lerne das Unternehmen noch kennen.",
+      "en": "I’m still getting familiar with the company.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-017",
+      "de": "Ich habe bisher noch nicht so viel zu tun.",
+      "en": "I don’t have that much to do yet.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-018",
+      "de": "Ich konnte bisher noch nicht richtig loslegen.",
+      "en": "I haven’t really been able to get started yet.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-019",
+      "de": "Mein Chef ist wirklich sehr beschäftigt.",
+      "en": "My boss is really busy.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-020",
+      "de": "Er hat keine Zeit, mir die Aufgaben zu übergeben.",
+      "en": "He doesn’t have time to hand over the tasks to me.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-021",
+      "de": "Aufgaben übergeben",
+      "en": "To hand over tasks",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-022",
+      "de": "Verantwortung übernehmen",
+      "en": "To take on responsibilities",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-023",
+      "de": "Die Aufgaben gemeinsam durchgehen",
+      "en": "To go through the tasks together",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-024",
+      "de": "Etwas ansprechen",
+      "en": "To bring something up",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-025",
+      "de": "Anfangen / richtig loslegen",
+      "en": "To get started",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-026",
+      "de": "Neue Aufgaben übernehmen",
+      "en": "To take on new tasks",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-027",
+      "de": "In etwas eingebunden sein",
+      "en": "To be involved in something",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-028",
+      "de": "Mehr Verantwortung haben",
+      "en": "To have more responsibilities",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-029",
+      "de": "Einen Termin vereinbaren",
+      "en": "To schedule a meeting",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-030",
+      "de": "Wir haben jeden Montag ein wöchentliches Teammeeting.",
+      "en": "We have a weekly team meeting every Monday.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-031",
+      "de": "Ich frage ihn, ob wir die Aufgaben diese Woche durchgehen können.",
+      "en": "I ask him if we can go through the tasks that week.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-032",
+      "de": "Er sagt immer, dass wir es bald machen.",
+      "en": "He always says we’ll do it soon.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-033",
+      "de": "Das sagt er jede Woche, aber es passiert nichts.",
+      "en": "He says that every week, but nothing really happens.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-034",
+      "de": "Eigentlich passiert nichts.",
+      "en": "Nothing really happens.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-035",
+      "de": "Ich hatte bisher nicht wirklich die Gelegenheit, …",
+      "en": "I haven’t really had the chance to …",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-036",
+      "de": "Ich werde zunehmend frustrierter.",
+      "en": "I’m getting more and more frustrated.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-037",
+      "de": "Mir wird zunehmend langweiliger.",
+      "en": "I’m getting more and more bored.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-038",
+      "de": "Am Anfang war ich wirklich motiviert.",
+      "en": "I was really motivated at the beginning.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-039",
+      "de": "Ich hatte mich wirklich auf diesen Job gefreut.",
+      "en": "I was really looking forward to this job.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-040",
+      "de": "Ich bin frustriert und enttäuscht.",
+      "en": "I’m feeling frustrated and disappointed.",
+      "cat": "Work",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-041",
+      "de": "Ich habe das Gefühl, dass …",
+      "en": "I feel like …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-042",
+      "de": "Ich denke …",
+      "en": "I think …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-043",
+      "de": "Ich schätze / Ich vermute …",
+      "en": "I guess …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-044",
+      "de": "Ich weiß nicht genau, wie ich es erklären soll.",
+      "en": "I’m not quite sure how to explain it.",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-045",
+      "de": "Der Grund dafür ist, dass …",
+      "en": "The reason is that …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-046",
+      "de": "Das ist ein Grund.",
+      "en": "That’s one reason.",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-047",
+      "de": "Ein weiterer Grund ist …",
+      "en": "Another reason is …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-048",
+      "de": "Das kommt darauf an.",
+      "en": "It depends.",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-049",
+      "de": "Das hängt von der Situation ab.",
+      "en": "It depends on the situation.",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-050",
+      "de": "Ehrlich gesagt …",
+      "en": "Honestly, …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-051",
+      "de": "Eigentlich / tatsächlich …",
+      "en": "Actually, …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-052",
+      "de": "Um ehrlich zu sein …",
+      "en": "To be honest, …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-053",
+      "de": "Ich interessiere mich besonders für …",
+      "en": "I’m particularly interested in …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-054",
+      "de": "Ich würde gerne …",
+      "en": "I’d like to …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-055",
+      "de": "Ich würde sehr gerne …",
+      "en": "I would love to …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-056",
+      "de": "Mein Ziel ist es, …",
+      "en": "My goal is to …",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-057",
+      "de": "Ich möchte stärker eingebunden sein.",
+      "en": "I want to be more involved.",
+      "cat": "Opinions",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-058",
+      "de": "Die Sache ist …",
+      "en": "The thing is …",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-059",
+      "de": "Das Problem ist …",
+      "en": "The problem is …",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-060",
+      "de": "Was ich meine, ist …",
+      "en": "What I mean is …",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-061",
+      "de": "Was ich sagen möchte, ist …",
+      "en": "What I want to say is …",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-062",
+      "de": "Soweit ich weiß …",
+      "en": "As far as I know …",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-063",
+      "de": "Aus meiner Sicht …",
+      "en": "From my point of view …",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-064",
+      "de": "Es stellt sich heraus, dass …",
+      "en": "It turns out that …",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-065",
+      "de": "Darüber habe ich bisher noch nicht nachgedacht.",
+      "en": "I haven’t thought about that before.",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-066",
+      "de": "Lass mich kurz darüber nachdenken.",
+      "en": "Let me think about that for a second.",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-067",
+      "de": "Wie soll ich das ausdrücken?",
+      "en": "How can I put this?",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-068",
+      "de": "Ich weiß nicht, wie ich es in Worte fassen soll.",
+      "en": "I don’t know how to put it into words.",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-069",
+      "de": "Das ist eine gute Frage.",
+      "en": "That’s a good question.",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-070",
+      "de": "Das ergibt Sinn.",
+      "en": "It makes sense.",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-071",
+      "de": "Das macht einen großen Unterschied.",
+      "en": "That makes a big difference.",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-072",
+      "de": "Ich verstehe, was du meinst.",
+      "en": "I see what you mean.",
+      "cat": "Speaking naturally",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-073",
+      "de": "Ich bin daran gewöhnt.",
+      "en": "I’m used to it.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-074",
+      "de": "Ich bin es nicht gewohnt.",
+      "en": "I’m not used to it.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-075",
+      "de": "Ich bin es gewohnt, früh aufzustehen.",
+      "en": "I’m used to getting up early.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-076",
+      "de": "Ich gewöhne mich daran.",
+      "en": "I’m getting used to it.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-077",
+      "de": "Ich gewöhne mich langsam daran.",
+      "en": "I’m slowly getting used to it.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-078",
+      "de": "Ich habe mich daran gewöhnt.",
+      "en": "I’ve got used to it.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-079",
+      "de": "Ich habe mich daran gewöhnt.",
+      "en": "I’ve gotten used to it.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-080",
+      "de": "Ich habe mich daran gewöhnt.",
+      "en": "I got used to it.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-081",
+      "de": "Du wirst dich daran gewöhnen.",
+      "en": "You’ll get used to it.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-082",
+      "de": "Es hat eine Weile gedauert, bis ich mich daran gewöhnt habe.",
+      "en": "It took me a while to get used to it.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-083",
+      "de": "Es war am Anfang nicht einfach.",
+      "en": "It wasn’t easy at first.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-084",
+      "de": "Ich gewöhne mich daran, von zu Hause aus zu arbeiten.",
+      "en": "I’m getting used to working from home.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-085",
+      "de": "Ich bin es gewohnt, jeden Tag Auto zu fahren.",
+      "en": "I’m used to driving every day.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-086",
+      "de": "Ich gewöhne mich langsam daran, mit öffentlichen Verkehrsmitteln zu reisen.",
+      "en": "I’m slowly getting used to travelling by public transport.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-087",
+      "de": "Es hat eine Weile gedauert, bis ich es verstanden habe.",
+      "en": "It took me a while to understand it.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-088",
+      "de": "Es hat eine Weile gedauert, Englisch zu lernen.",
+      "en": "It took me a while to learn English.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-089",
+      "de": "Früher bin ich regelmäßig Auto gefahren.",
+      "en": "I used to drive.",
+      "cat": "Grammar",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-090",
+      "de": "Ich war noch nie in Japan.",
+      "en": "I’ve never been to Japan.",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-091",
+      "de": "Ich war schon einmal in Asien.",
+      "en": "I’ve been to Asia before.",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-092",
+      "de": "Ich bin zum ersten Mal in Japan.",
+      "en": "This is my first time in Japan.",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-093",
+      "de": "Ich habe mehrere Länder besucht.",
+      "en": "I’ve visited several countries.",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-094",
+      "de": "Ich bin hier im Urlaub.",
+      "en": "I’m here on holiday.",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-095",
+      "de": "Ich bleibe zwei Wochen hier.",
+      "en": "I’m staying here for two weeks.",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-096",
+      "de": "Ich möchte neue Orte entdecken.",
+      "en": "I want to discover new places.",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-097",
+      "de": "Ich möchte die lokale Kultur erleben.",
+      "en": "I want to experience the local culture.",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-098",
+      "de": "Ich plane, durch das Land zu reisen.",
+      "en": "I’m planning to travel around the country.",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-099",
+      "de": "Ich werde zurück nach Deutschland fliegen.",
+      "en": "I’m going to fly back to Germany.",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-100",
+      "de": "Was führt dich hierher?",
+      "en": "What brings you here?",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-101",
+      "de": "Wie lange bleibst du?",
+      "en": "How long are you staying?",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-102",
+      "de": "Warst du schon einmal hier?",
+      "en": "Have you been here before?",
+      "cat": "Travelling",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-103",
+      "de": "Es kommt auf das Land an.",
+      "en": "It depends on the country.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-104",
+      "de": "Es hängt von der Art der Reise ab.",
+      "en": "It depends on the kind of trip.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-105",
+      "de": "Vorausplanen",
+      "en": "To plan ahead",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-106",
+      "de": "Alles im Voraus planen",
+      "en": "To plan everything in advance",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-107",
+      "de": "Wir haben die ganze Reise im Voraus geplant.",
+      "en": "We planned the whole trip in advance.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-108",
+      "de": "Wir haben unsere Zugtickets im Voraus gebucht.",
+      "en": "We booked our train tickets in advance.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-109",
+      "de": "Ich bin lieber spontan.",
+      "en": "I prefer to be spontaneous.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-110",
+      "de": "Ich bin gerne spontan.",
+      "en": "I like being spontaneous.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-111",
+      "de": "Unterwegs",
+      "en": "Along the way",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-112",
+      "de": "Wir entscheiden, was wir am nächsten Tag machen.",
+      "en": "We decide what to do the next day.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-113",
+      "de": "Wir liegen abends im Bett.",
+      "en": "We lie in bed in the evening.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-114",
+      "de": "Neue Orte erkunden",
+      "en": "To explore new places",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-115",
+      "de": "Das ganze Land erkunden",
+      "en": "To explore the whole country",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-116",
+      "de": "Zeit in der Natur verbringen",
+      "en": "To spend time in nature",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-117",
+      "de": "Am Strand entspannen",
+      "en": "To relax on the beach",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-118",
+      "de": "Mir wird schnell langweilig.",
+      "en": "I get bored easily.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-119",
+      "de": "Wenn ich es zu lange mache, wird mir langweilig.",
+      "en": "If I do it for too long, I get bored.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-120",
+      "de": "Ich erkunde lieber neue Orte, anstatt am Strand zu liegen.",
+      "en": "I prefer exploring new places rather than lying on the beach.",
+      "cat": "Travel planning",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-121",
+      "de": "Es gab nicht viel zu tun.",
+      "en": "There wasn’t much to do.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-122",
+      "de": "Es gab nicht viele Dinge zu unternehmen.",
+      "en": "There weren’t many things to do.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-123",
+      "de": "Wir wussten nicht, was wir machen sollten.",
+      "en": "We didn’t know what to do.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-124",
+      "de": "Uns wurde langweilig.",
+      "en": "We got bored.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-125",
+      "de": "Wir haben zu viel Zeit dort verbracht.",
+      "en": "We spent too much time there.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-126",
+      "de": "Wir haben dort unsere Zeit verschwendet.",
+      "en": "We wasted our time there.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-127",
+      "de": "Zwei Tage hätten gereicht.",
+      "en": "Two days would have been enough.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-128",
+      "de": "Rückblickend / im Nachhinein …",
+      "en": "Looking back, …",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-129",
+      "de": "Rückblickend wären zwei Tage mehr als genug gewesen.",
+      "en": "Looking back, two days would have been more than enough.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-130",
+      "de": "Wir hätten länger bleiben sollen.",
+      "en": "We should have stayed longer.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-131",
+      "de": "Wir hätten mehr Orte besuchen können.",
+      "en": "We could have visited more places.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-132",
+      "de": "Wir hatten nicht genug Zeit.",
+      "en": "We didn’t have enough time.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-133",
+      "de": "Letztendlich haben wir zu viel Zeit dort verbracht.",
+      "en": "We ended up spending too much time there.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-134",
+      "de": "Es lohnt sich, den Ort zu besuchen.",
+      "en": "It’s worth visiting.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-135",
+      "de": "Ein Besuch lohnt sich.",
+      "en": "It’s worth a visit.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-136",
+      "de": "Es ist das Geld definitiv wert.",
+      "en": "It’s definitely worth the money.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-137",
+      "de": "Wir haben viel Gutes über diesen Ort gehört.",
+      "en": "We’ve heard great things about this place.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-138",
+      "de": "Sie sind nicht so überfüllt.",
+      "en": "They’re not as crowded.",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-139",
+      "de": "Weniger touristische Orte",
+      "en": "Less touristy places",
+      "cat": "Travel experiences",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-140",
+      "de": "Die Kultur unterscheidet sich stark von der deutschen Kultur.",
+      "en": "The culture is very different from German culture.",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-141",
+      "de": "Das ist ein riesiger Unterschied.",
+      "en": "That’s a huge difference.",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-142",
+      "de": "Obwohl …",
+      "en": "Even though …",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-143",
+      "de": "Obwohl …",
+      "en": "Although …",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-144",
+      "de": "Ich war überrascht von …",
+      "en": "I was surprised by …",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-145",
+      "de": "Es gibt viel zu entdecken.",
+      "en": "There’s a lot to discover.",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-146",
+      "de": "Mehr, als wir erwartet hatten",
+      "en": "More than we expected",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-147",
+      "de": "Nicht besonders bekannt",
+      "en": "Not very well-known",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-148",
+      "de": "Nicht besonders touristisch",
+      "en": "Not particularly touristy",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-149",
+      "de": "Es ist überraschend ruhig.",
+      "en": "It’s surprisingly peaceful.",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-150",
+      "de": "Die Menschen nehmen sehr viel Rücksicht aufeinander.",
+      "en": "People are very considerate of others.",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-151",
+      "de": "Sie sind sehr höflich und freundlich.",
+      "en": "They’re very polite and friendly.",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-152",
+      "de": "Freundlich gegenüber Touristen",
+      "en": "Friendly towards tourists",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-153",
+      "de": "Die Menschen gehen oft alleine ins Restaurant.",
+      "en": "People often go to restaurants on their own.",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-154",
+      "de": "In Deutschland gehen wir normalerweise mit Freunden ins Restaurant.",
+      "en": "In Germany, we usually go to restaurants with friends.",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-155",
+      "de": "Wir haben so gut wie nie Polizeisirenen gehört.",
+      "en": "We hardly ever heard police sirens.",
+      "cat": "Culture",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-156",
+      "de": "Sich fortbewegen",
+      "en": "Getting around",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-157",
+      "de": "In Japan kommt man leicht herum.",
+      "en": "Getting around Japan is easy.",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-158",
+      "de": "Eine praktische Art zu reisen",
+      "en": "A convenient way to travel",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-159",
+      "de": "Es ist sehr praktisch.",
+      "en": "It’s very convenient.",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-160",
+      "de": "Von A nach B kommen",
+      "en": "To get from A to B",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-161",
+      "de": "Von einer Stadt in eine andere reisen",
+      "en": "To travel from one city to another",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-162",
+      "de": "Mit dem Auto / Zug / Flugzeug / Bus",
+      "en": "By car / by train / by plane / by bus",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-163",
+      "de": "Die Städte liegen 500 Kilometer auseinander.",
+      "en": "The cities are 500 kilometres apart.",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-164",
+      "de": "Es hat nur drei Stunden gedauert.",
+      "en": "It only took us three hours.",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-165",
+      "de": "Die Züge sind immer pünktlich.",
+      "en": "The trains are always on time.",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-166",
+      "de": "Die Züge sind zuverlässig.",
+      "en": "The trains are reliable.",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-167",
+      "de": "Der Zug fährt pünktlich ab.",
+      "en": "The train leaves on time.",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-168",
+      "de": "Es ist eine schnelle und praktische Art zu reisen.",
+      "en": "It’s a fast and convenient way to travel.",
+      "cat": "Transport",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-169",
+      "de": "Allerdings / jedoch",
+      "en": "However",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-170",
+      "de": "Wohingegen",
+      "en": "Whereas",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-171",
+      "de": "Auf der anderen Seite",
+      "en": "On the other hand",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-172",
+      "de": "Außerdem",
+      "en": "In addition",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-173",
+      "de": "Besonders",
+      "en": "Especially",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-174",
+      "de": "Anscheinend",
+      "en": "Apparently",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-175",
+      "de": "Leider",
+      "en": "Unfortunately",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-176",
+      "de": "Zum Beispiel",
+      "en": "For example",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-177",
+      "de": "Insbesondere",
+      "en": "In particular",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-178",
+      "de": "Anstatt",
+      "en": "Rather than",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-179",
+      "de": "So viel wie möglich",
+      "en": "As much as possible",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-180",
+      "de": "Es sei denn",
+      "en": "Unless",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-181",
+      "de": "Trotz",
+      "en": "Despite",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-182",
+      "de": "Alleine",
+      "en": "On my own / by myself",
+      "cat": "Linking words",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-183",
+      "de": "Ich reise gerne.",
+      "en": "I enjoy travelling.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-184",
+      "de": "Ich verbringe gerne Zeit in der Natur.",
+      "en": "I love spending time in nature.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-185",
+      "de": "Ich erkunde lieber Städte.",
+      "en": "I prefer exploring cities.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-186",
+      "de": "Ich freue mich darauf, neue Menschen kennenzulernen.",
+      "en": "I’m looking forward to meeting new people.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-187",
+      "de": "Ich bin für die Entwicklung von Key Accounts verantwortlich.",
+      "en": "I’m responsible for developing key accounts.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-188",
+      "de": "Ich bin es gewohnt, Auto zu fahren.",
+      "en": "I’m used to driving.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-189",
+      "de": "Ich gewöhne mich daran, alleine zu reisen.",
+      "en": "I’m getting used to travelling alone.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-190",
+      "de": "Es ist üblich, alleine zu essen.",
+      "en": "It’s common to eat alone.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-191",
+      "de": "Es dauerte eine Weile, bis ich es verstanden habe.",
+      "en": "It took me a while to understand.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-192",
+      "de": "Wenn ich zu lange bleibe, wird mir langweilig.",
+      "en": "If I stay too long, I get bored.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-193",
+      "de": "Trotz seiner Größe ist es ruhig.",
+      "en": "Despite its size, it’s peaceful.",
+      "cat": "Grammar patterns",
+      "note": ""
+    },
+    {
+      "id": "learn-20261216-194",
+      "de": "Obwohl es groß ist, ist es ruhig.",
+      "en": "Even though it’s big, it’s peaceful.",
+      "cat": "Grammar patterns",
+      "note": ""
     }
   ]
 }
